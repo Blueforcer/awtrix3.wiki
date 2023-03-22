@@ -21,7 +21,7 @@ During the development of Awtrix Light, usability and simplicity were my top pri
 Join the thousands of satisfied awtrix users who have already chosen Awtrix 2 and Awtrix  Light and experience the difference today!
   
   
-### **Starting is easy as 1-2-3:**  
+## **Starting is easy as 1-2-3:**  
   
 1. 🖥️  Flashing. Connect your Clock to your PC or Mac and flash it with  
 https://blueforcer.github.io/awtrix-light/  
