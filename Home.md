@@ -1,17 +1,16 @@
 ## AWTRIX LIGHT
   
 **Awtrix Light has nothing to do with the older Awtrix 2.**
-  
-**If you want to support the development, buy me a coffee :coffee:**  
-https://github.com/sponsors/Blueforcer  
-https://paypal.me/blueforcer  
-  
 Awtrix Light is a custom firmware for the [Ulanzi Smart Pixel clock](https://www.ulanzi.com/products/ulanzi-pixel-smart-clock-2882).  
  
 You can build your own like awtrix 2 with a ESP32 and 4MB Flash.  
 Pinout can be found here:  
 https://templates.blakadder.com/ulanzi_TC001.html  
-  
+ 
+**If you want to support the development, buy me a coffee :coffee:**  
+https://github.com/sponsors/Blueforcer  
+https://paypal.me/blueforcer  
+   
 **Awtrix Light**, a standalone device that offers a simple and user-friendly interface, making it the perfect solution for non-techies who want to enjoy the benefits of an well known awtrix.  
 
 It is ready to use straight out of the box, with time, date, temperature, and humidity pages pre-installed. You don't need to do anything other than turning it on to start using these features. 
