@@ -1,4 +1,4 @@
-AWTRIX LIGHT
+## AWTRIX LIGHT
 
  DONT FLASH IT TO YOUR AWTRIX 2 WEMOS OR ANY OTHER ESP8266!
 **Awtrix Light  has nothing to do with the older Awtrix 2. **  
@@ -18,7 +18,7 @@ Awtrix Light, a standalone device that offers a simple and user-friendly interfa
 During the development of Awtrix Light, usability and simplicity were my top priorities. My aim was to make it easy for non-tech-savvy users to benefit from Awtrix Light without any headaches or hours of scripting. Awtrix Light is ready to use straight out of the box, without the need for a single line of code or command. However, for those with more advanced skills, the customization options available with custom pages allow you to take Awtrix Light to its full potential. With Awtrix Light, you can effortlessly bring your ideas to life and enjoy a hassle-free experience. Join the thousands of satisfied awtrix users who have already chosen Awtrix 2 and Awtrix  Light and experience the difference today!
   
   
-**Starting is easy as 1-2-3:**  
+### **Starting is easy as 1-2-3:**  
   
 1. 🖥️  Flashing. Connect your Clock to your PC or Mac and flash it with  
 https://blueforcer.github.io/awtrix-light/  
