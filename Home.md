@@ -1,6 +1,6 @@
 ## AWTRIX LIGHT
-
- DONT FLASH IT TO YOUR AWTRIX 2 WEMOS OR ANY OTHER ESP8266!
+  
+ DONT FLASH IT TO YOUR AWTRIX 2 WEMOS OR ANY OTHER ESP8266!  
 **Awtrix Light  has nothing to do with the older Awtrix 2. **  
   
 **If you want to support the development, buy me a coffee :coffee: **  
