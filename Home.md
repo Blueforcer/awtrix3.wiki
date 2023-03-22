@@ -21,7 +21,7 @@ During the development of Awtrix Light, usability and simplicity were my top pri
   
 **Starting is easy as 1-2-3:**  
   
-1.:desktop:  Flashing. Connect your Clock to your PC or Mac and flash it with  
+1. :desktop: Flashing. Connect your Clock to your PC or Mac and flash it with  
 https://blueforcer.github.io/awtrix-light/  
 2. :signal_strength: After flashing, Awtrix will open an access point with the name "AWTRIX LIGHT". Connect with PW "12345678".  
 3. :mag: Open a browser and navigate to 192.168.4.1. Enter your WiFi information and reboot the clock.  
