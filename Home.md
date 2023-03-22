@@ -1,6 +1,6 @@
 ## AWTRIX LIGHT
   
-**Awtrix Light has nothing to do with the older Awtrix 2. **  
+**Awtrix Light has nothing to do with the older Awtrix 2.**
   
 **If you want to support the development, buy me a coffee :coffee: **  
 https://github.com/sponsors/Blueforcer  
