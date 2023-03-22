@@ -2,7 +2,7 @@
   
 ### Awtrix Light has nothing to do with the older Awtrix 2.
   
-**If you want to support the development, buy me a coffee :coffee: **  
+**If you want to support the development, buy me a coffee :coffee:**  
 https://github.com/sponsors/Blueforcer  
 https://paypal.me/blueforcer  
   
