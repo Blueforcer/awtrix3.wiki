@@ -1,6 +1,6 @@
 ## AWTRIX LIGHT
   
-**Awtrix Light has nothing to do with the older Awtrix 2.**
+**Awtrix Light has nothing to do with the older Awtrix 2.**  
 Awtrix Light is a custom firmware for the [Ulanzi Smart Pixel clock](https://www.ulanzi.com/products/ulanzi-pixel-smart-clock-2882).  
  
 You can build your own like awtrix 2 with a ESP32 and 4MB Flash.  
